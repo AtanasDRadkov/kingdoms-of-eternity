@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.1
+# Kingdoms of Eternity — v0.2
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -17,3 +17,11 @@ An original, mobile-first fantasy strategy game inspired by classic turn-based a
 
 ## Scope
 One hero, one faction, five recruitable creatures, four enemy creatures, fixed encounter locations with randomized terrain, and a defended final castle. Rival roaming heroes, independent enemy economies, campaigns, sound, and original illustrated sprites are deferred.
+
+## v0.2 updates
+- Illustrated adventure markers, connected roads, refined terrain and mobile controls.
+- Scout enemy armies before committing to a fight.
+- Turn-order display, Wait action, and targeted Arcane Bolt.
+- New hero skill points at future level-ups: attack, defense, movement or mana.
+- Return-to-Dawnwatch shortcut and next-day income / weekly recruitment countdown.
+- Retains the v0.1 local save key and schema, including mid-battle saves.
