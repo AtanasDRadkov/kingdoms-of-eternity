@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.2
+# Kingdoms of Eternity — v0.3
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -25,3 +25,10 @@ One hero, one faction, five recruitable creatures, four enemy creatures, fixed e
 - New hero skill points at future level-ups: attack, defense, movement or mana.
 - Return-to-Dawnwatch shortcut and next-day income / weekly recruitment countdown.
 - Retains the v0.1 local save key and schema, including mid-battle saves.
+
+## v0.3 — Artifacts & Arcana
+- Four unique artifacts equip automatically; bonuses appear in Hero & army.
+- Five targeted spells in the spellbook, unlocked by hero level.
+- Five troop upgrades at Dawnwatch; upgrades convert the whole existing stack, and future recruitment uses the upgraded type. Shared weekly stock is retained.
+- New locations: artifacts, ruins, magic well and trading post. Existing saves gain the locations on empty accessible tiles without replacing existing objects.
+- Same local save key; existing mid-battle saves remain compatible.
