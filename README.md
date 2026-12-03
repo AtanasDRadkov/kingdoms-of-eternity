@@ -1,2 +1,19 @@
-# kingdoms-of-eternity
-A mobile fantasy strategy game inspired by Heroes III.
+# Kingdoms of Eternity — v0.1
+An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
+
+## Publish on GitHub Pages
+1. Create a new GitHub repository (e.g. `kingdoms-of-eternity`).
+2. Upload the files from this ZIP directly into the root of the repository, not into an extra folder. Commit to `main`.
+3. Open Settings > Pages. Under Build and deployment, choose Deploy from a branch, `main`, and `/ (root)`; save.
+4. Open the Pages URL GitHub provides. For iPhone Home Screen installation, open the URL in Safari, tap Share, then Add to Home Screen. In Chrome on Android, use the menu and Install app / Add to Home screen.
+
+## How to play
+- Start at Dawnwatch with a knight, militia, archers and resources. Use the Town tab to recruit and build. Recruit only when your hero is at the castle; construction works remotely.
+- Tap a visible tile on the map. The hero moves by a legal path until reaching the target, running out of movement, or triggering an encounter. Explore the edge of the fog. Water and mountains are impassable.
+- Capture mines for daily income and collect caches. End the day to replenish movement and some mana. Troops become available each week.
+- In combat, blue units are yours; red units are hostile. Tap a highlighted green cell to move, or an outlined enemy to attack. Enemy turns run automatically. Arcane Bolt automatically targets the enemy stack with the lowest remaining HP. Heal restores the injured top creature in your active stack. One spell per round.
+- Conquer Blackthorn Keep in the northeast to win. Losing your entire army ends the game.
+- Progress is saved locally in the browser. Clearing site data may erase it. The service worker caches the application on supported HTTPS hosts for offline play after initial installation.
+
+## Scope
+One hero, one faction, five recruitable creatures, four enemy creatures, fixed encounter locations with randomized terrain, and a defended final castle. Rival roaming heroes, independent enemy economies, campaigns, sound, and original illustrated sprites are deferred.
