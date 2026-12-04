@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.3
+# Kingdoms of Eternity — v0.4
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -32,3 +32,10 @@ One hero, one faction, five recruitable creatures, four enemy creatures, fixed e
 - Five troop upgrades at Dawnwatch; upgrades convert the whole existing stack, and future recruitment uses the upgraded type. Shared weekly stock is retained.
 - New locations: artifacts, ruins, magic well and trading post. Existing saves gain the locations on empty accessible tiles without replacing existing objects.
 - Same local save key; existing mid-battle saves remain compatible.
+
+## v0.4 — The Rival Kingdom
+- Lord Malric moves on the adventure map when you end the day. Blackthorn earns income, constructs buildings, recruits troops, and contests mines. The rival starts with a three-day preparation period, including when an older save is upgraded.
+- Blackthorn can attack Dawnwatch after its preparation and expansion period. Watch the warning before an attack. Recruit into the castle garrison from the Town screen even while away, or transfer up to five troops at a time when your hero is home.
+- If attacked while away, command the garrison in tactical combat without hero magic. If home, the hero and garrison fight together; surviving troops are split back proportionally. Losing Dawnwatch ends the adventure.
+- Defeating Malric delays his return for seven days; capturing Blackthorn still wins the game. Red mounted hero and red exclamation mine badges are explained in the legend.
+- Existing saves and battles migrate without resetting progress. AI is intentionally rule-based rather than a full multi-hero simulation.
