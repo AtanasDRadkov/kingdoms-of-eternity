@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.4
+# Kingdoms of Eternity — v0.5
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -39,3 +39,10 @@ One hero, one faction, five recruitable creatures, four enemy creatures, fixed e
 - If attacked while away, command the garrison in tactical combat without hero magic. If home, the hero and garrison fight together; surviving troops are split back proportionally. Losing Dawnwatch ends the adventure.
 - Defeating Malric delays his return for seven days; capturing Blackthorn still wins the game. Red mounted hero and red exclamation mine badges are explained in the legend.
 - Existing saves and battles migrate without resetting progress. AI is intentionally rule-based rather than a full multi-hero simulation.
+
+## v0.5 — The Expanding Realm
+- The adventure map grows from 12×12 to 16×16, with a movable 12×12 viewport and center-on-hero button. Existing coordinates, exploration, battles and objects are retained; a road connects the new territory.
+- Capture Silverhold and Greenhaven by defeating their neutral guards. Each town generates income into the shared treasury, has separate construction, weekly recruitment and garrison. Creature upgrades remain exclusive to Dawnwatch. Blackthorn AI still targets Dawnwatch rather than the new towns.
+- Hire Lady Elara (Mage) and Rowan (Ranger) for 1,200 gold each in Dawnwatch's tavern. Each has independent movement, army, XP, equipment and mana. Switch between them using the hero selector. Ending a day advances every hero and Blackthorn. A defeated traveling hero is lost, but remaining heroes may continue; losing Dawnwatch still ends the game.
+- New neutral monsters: Skeletons, Stone Golems and Wyverns. Guarded treasures give bonus gold and crystals. All map markers are in the legend.
+- Save migration tested, including active battles and rival location. AI and game balance still need real-world playtesting.
