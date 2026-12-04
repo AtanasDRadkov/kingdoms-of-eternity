@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.6
+# Kingdoms of Eternity — v0.7
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -51,3 +51,11 @@ One hero, one faction, five recruitable creatures, four enemy creatures, fixed e
 - Move a hero onto another friendly hero's tile to open Exchange armies, or tap the shared tile / Exchange armies button. Transfer individual troops, entire creature stacks, or the entire army in either direction without cost. Heroes with no troops can move, explore and recruit but cannot initiate battles; an enemy can still capture them. A numbered badge marks heroes sharing a tile.
 - New adventures offer The Kingdom (balanced), The Wildlands (fast troops and +1 hero movement), and The Undying (raise up to four skeletons after a victorious hero battle). Each has five recruitable creatures, five upgrades, and faction-specific creature buildings. All controlled towns and hired heroes use the chosen faction's roster. Existing adventures retain The Kingdom. Choose ? → Start a new game to change faction; this replaces the current save.
 - Army exchange, empty-hero behavior, faction recruitment and upgrades, existing battle/save migration, and faction persistence tested in JS. Mobile playtesting and balance still pending.
+
+## v0.7 — Worlds & Chronicles
+- Three independent device-local adventure slots. Existing saves become Slot 1. Open ? → Manage adventures / New game, create an empty slot, or resume another adventure. Replacing an occupied slot requires confirmation. Saves persist across reloads, including active battles.
+- New adventures generate randomized 12×12, 16×16 or 20×20 maps, including castle locations, resources, roads, monsters and treasures. The mobile viewport remains 12×12. Existing adventures retain their maps.
+- Relaxed, Standard and Veteran difficulty adjust rival income, movement, preparation time and attack timing. Conquest, Dominion (both frontier castles) and Prosperity (15,000 gold and one frontier castle) objectives; conquering Blackthorn always wins. Three standalone scenario presets: Border War, Two Crowns, Merchant Prince. These are not yet linked narrative campaigns.
+- Six playable factions: The Kingdom, Wildlands, Undying, Infernal (+15% melee damage), Arcane (+6 mana per hero), Highlanders (+250 daily gold). Each has five base creatures and five upgrades.
+- Malric targets all friendly heroes and can conquer and defend frontier castles; captured enemy towns contribute to Blackthorn's income. A frontier castle can be lost and retaken without ending the adventure. Dawnwatch remains essential. Neutral castle fights by the AI use an approximate strength calculation, not a full tactical simulation.
+- Tested migration from v0.6, independent saves, faction switching, hero exchanges, alternative victory, frontier defense and recapture, and 60 randomized maps (20 per size). Actual mobile playtesting and balancing remain pending.
