@@ -1,4 +1,4 @@
-# Kingdoms of Eternity — v0.5
+# Kingdoms of Eternity — v0.6
 An original, mobile-first fantasy strategy game inspired by classic turn-based adventure games. No external libraries, accounts, servers, or API keys.
 
 ## Publish on GitHub Pages
@@ -46,3 +46,8 @@ One hero, one faction, five recruitable creatures, four enemy creatures, fixed e
 - Hire Lady Elara (Mage) and Rowan (Ranger) for 1,200 gold each in Dawnwatch's tavern. Each has independent movement, army, XP, equipment and mana. Switch between them using the hero selector. Ending a day advances every hero and Blackthorn. A defeated traveling hero is lost, but remaining heroes may continue; losing Dawnwatch still ends the game.
 - New neutral monsters: Skeletons, Stone Golems and Wyverns. Guarded treasures give bonus gold and crystals. All map markers are in the legend.
 - Save migration tested, including active battles and rival location. AI and game balance still need real-world playtesting.
+
+## v0.6 — The Age of Factions
+- Move a hero onto another friendly hero's tile to open Exchange armies, or tap the shared tile / Exchange armies button. Transfer individual troops, entire creature stacks, or the entire army in either direction without cost. Heroes with no troops can move, explore and recruit but cannot initiate battles; an enemy can still capture them. A numbered badge marks heroes sharing a tile.
+- New adventures offer The Kingdom (balanced), The Wildlands (fast troops and +1 hero movement), and The Undying (raise up to four skeletons after a victorious hero battle). Each has five recruitable creatures, five upgrades, and faction-specific creature buildings. All controlled towns and hired heroes use the chosen faction's roster. Existing adventures retain The Kingdom. Choose ? → Start a new game to change faction; this replaces the current save.
+- Army exchange, empty-hero behavior, faction recruitment and upgrades, existing battle/save migration, and faction persistence tested in JS. Mobile playtesting and balance still pending.
